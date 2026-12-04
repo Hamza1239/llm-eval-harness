@@ -1,0 +1,53 @@
+[
+  {
+    "id": "primary-endpoint",
+    "question": "What PASI 75 response rate did veltrazine reach at week 16 in VEL-301, and how did it compare with placebo?",
+    "relevantDocs": ["trial-summary"],
+    "expectedFacts": [
+      { "id": "pasi-veltrazine", "text": "61% of veltrazine patients reached PASI 75 at week 16", "keywords": ["61%"] },
+      { "id": "pasi-placebo", "text": "14% of placebo patients reached PASI 75", "keywords": ["14%"] }
+    ]
+  },
+  {
+    "id": "common-adverse-events",
+    "question": "What were the most common adverse events on veltrazine?",
+    "relevantDocs": ["safety-report"],
+    "expectedFacts": [
+      { "id": "headache", "text": "Headache occurred in 9% of veltrazine patients", "keywords": ["headache", "9%"] },
+      { "id": "nausea", "text": "Nausea occurred in 7% of veltrazine patients", "keywords": ["nausea", "7%"] }
+    ]
+  },
+  {
+    "id": "hepatic-dosing",
+    "question": "What dose of veltrazine is recommended for patients with moderate hepatic impairment?",
+    "relevantDocs": ["dosing-guidance"],
+    "expectedFacts": [
+      { "id": "hepatic-20mg", "text": "The dose is reduced to 20 mg once daily in moderate hepatic impairment", "keywords": ["20 mg", "moderate hepatic"] }
+    ]
+  },
+  {
+    "id": "durability",
+    "question": "How many patients who reached PASI 75 at week 16 maintained the response at week 52?",
+    "relevantDocs": ["extension-study"],
+    "expectedFacts": [
+      { "id": "maintained-83", "text": "83% maintained PASI 75 at week 52", "keywords": ["83%"] }
+    ]
+  },
+  {
+    "id": "half-life-and-interactions",
+    "question": "What is the half-life of veltrazine, and what dose change is needed with a strong CYP3A4 inhibitor?",
+    "relevantDocs": ["pharmacokinetics", "dosing-guidance"],
+    "expectedFacts": [
+      { "id": "half-life", "text": "The terminal half-life is about 18 hours", "keywords": ["18 hours"] },
+      { "id": "cyp3a4-dose", "text": "The dose should be reduced to 20 mg with a strong CYP3A4 inhibitor", "keywords": ["20 mg", "cyp3a4"] }
+    ]
+  },
+  {
+    "id": "discontinuation",
+    "question": "How many veltrazine patients discontinued treatment because of adverse events in VEL-301?",
+    "relevantDocs": ["safety-report"],
+    "expectedFacts": [
+      { "id": "discontinued", "text": "3.6% of veltrazine patients discontinued because of adverse events", "keywords": ["3.6%"] }
+    ]
+  }
+]
